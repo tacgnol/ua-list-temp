@@ -1,0 +1,42 @@
+{{ $o := .o }}
+{{ $live := .live }}
+{{ $hasLive := false }}
+{{ range $live }}{{ if eq .org $o.id }}{{ $hasLive = true }}{{ end }}{{ end }}
+
+<article class="card org {{ if eq $o.status "inactive" }}inactive{{ end }}" id="org-{{ $o.id }}">
+  <header>
+    <h3>{{ $o.name }}{{ with $o.name_ua }} <span class="uk">/ {{ . }}</span>{{ end }}</h3>
+    <div class="badges">
+      {{ if $hasLive }}<span class="badge live-badge">{{ i18n "badge_live" }}</span>{{ end }}
+      {{ if $o.links.registration }}<span class="badge reg">{{ if eq $o.type "foreign-ngo" }}{{ i18n "badge_charity" }}{{ else }}{{ i18n "badge_ngo" }}{{ end }}</span>{{ end }}
+      {{ if eq $o.status "inactive" }}<span class="badge stale">{{ i18n "badge_inactive" }}</span>{{ end }}
+    </div>
+  </header>
+
+  <p class="desc">{{ $o.description }}</p>
+  {{ with $o.warning }}<p class="warning">⚠️ {{ . | markdownify }}</p>{{ end }}
+  {{ with $o.notes }}<p class="notes">{{ . | markdownify }}</p>{{ end }}
+  {{ with $o.verified_by }}<p class="notes">{{ i18n "vouched_by" }} {{ . | markdownify }}</p>{{ end }}
+
+  <ul class="links">
+    {{ with $o.handles }}{{ with .x }}<li><a href="https://x.com/{{ . }}">{{ partial "icon.html" "x" }}@{{ . }}</a></li>{{ end }}
+    {{ with .bluesky }}<li><a href="https://bsky.app/profile/{{ . }}">{{ partial "icon.html" "butterfly" }}Bluesky</a></li>{{ end }}{{ end }}
+    {{ with $o.links }}
+      {{ with .website }}<li><a href="{{ . }}">{{ partial "icon.html" "globe" }}{{ i18n "link_website" }}</a></li>{{ end }}
+      {{ with .linktree }}<li><a href="{{ . }}">{{ partial "icon.html" "tree" }}Linktree</a></li>{{ end }}
+      {{ with .donate }}<li><a href="{{ . }}" class="strong">{{ partial "icon.html" "heart" }}{{ i18n "link_donate" }}</a></li>{{ end }}
+      {{ with .transparency }}<li><a href="{{ . }}" class="strong">{{ partial "icon.html" "doc" }}{{ i18n "link_transparency" }}</a></li>{{ end }}
+      {{ with .registration }}<li><a href="{{ . }}">{{ partial "icon.html" "shield" }}{{ if eq $o.type "foreign-ngo" }}{{ i18n "link_charity_register" }}{{ else }}{{ i18n "link_registry" }}{{ end }}</a></li>{{ end }}
+      {{ with .monobank }}<li><a href="{{ . }}" class="strong" title="{{ i18n "ua_bank_tooltip" }}">{{ partial "icon.html" "jar" }}Monobank</a></li>{{ end }}
+      {{ with .privat }}<li><a href="{{ . }}" class="strong" title="{{ i18n "ua_bank_tooltip" }}">{{ partial "icon.html" "card" }}PrivatBank</a></li>{{ end }}
+      {{ range .other }}<li><a href="{{ .url }}">{{ partial "icon.html" "link" }}{{ .label }}</a></li>{{ end }}
+    {{ end }}
+    {{ with $o.handles }}{{ partial "social-links.html" . }}{{ end }}
+    {{ range $i, $e := $o.paypal }}
+      <li><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business={{ $e }}&item_name={{ $o.name | urlquery }}&currency_code=USD" class="strong">{{ partial "icon.html" "paypal" }}PayPal{{ if gt (len $o.paypal) 1 }} {{ add $i 1 }}{{ end }}</a></li>
+    {{ end }}
+  </ul>
+
+  {{ with $o.payment_note }}<p class="payment">{{ . | markdownify }}</p>{{ end }}
+  {{ with $o.last_verified }}<p class="verified-stamp">{{ i18n "last_checked" }}: {{ . }}</p>{{ end }}
+</article>

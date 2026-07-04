@@ -1,0 +1,11 @@
+# Copy into data/creators/ and rename to <id>.yaml
+
+id: example-creator
+name: "Creator Name"
+handles: { x: handle_without_at }
+makes: "What they make, one sentence."
+shop:
+  - { label: "Etsy shop", url: "https://etsy.com/shop/..." }
+# vouched_by: "[@handle](https://x.com/handle) — has bought from them."
+# notes: "Optional extra context."
+last_verified: 2026-07-04

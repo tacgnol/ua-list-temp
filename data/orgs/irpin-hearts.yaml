@@ -1,0 +1,11 @@
+id: irpin-hearts
+name: "Irpin Volunteer Association — Unbreakable Hearts"
+name_ua: "Ірпінське волонтерське об'єднання «Незламні серця»"
+type: ua-ngo
+status: active
+links:
+  website: https://irpinhearts.org.ua/en
+  transparency: https://irpinhearts.org.ua/en/news
+  registration: https://opendatabot.ua/c/44677183
+description: "Mission: help the Armed Forces, Territorial Defence Forces, and residents of the de-occupied territories."
+last_verified: 2025-08-23

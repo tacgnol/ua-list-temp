@@ -1,0 +1,12 @@
+id: project-konstantin
+name: "Project Konstantin"
+name_ua: "Проект Костянтин"
+type: ua-ngo
+status: active
+handles: { x: KonstantinTeam }
+links:
+  linktree: https://linktr.ee/projectkonstantin
+  website: https://projectkonstantin.org
+  registration: https://opendatabot.ua/c/45270417
+description: "Casualty evacuation for soldiers, supply of vehicles and other supplies to the AFU, and medical training."
+last_verified: 2025-08-23

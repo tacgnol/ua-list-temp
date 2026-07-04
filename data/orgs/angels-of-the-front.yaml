@@ -1,0 +1,11 @@
+id: angels-of-the-front
+name: "Angels of the Front"
+name_ua: "ЯнголиФронту"
+type: ua-ngo
+status: active
+handles: { x: AngelsFrontUA }
+links:
+  website: https://angelsofthefront.org
+  registration: https://opendatabot.ua/c/45025245
+description: "Help for the military (drones, night vision, tablets, laptops, equipment, IFAK, camouflage nets, cars) and civilians (food packages, baby food, hygiene products)."
+last_verified: 2025-08-23

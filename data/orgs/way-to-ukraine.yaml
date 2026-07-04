@@ -1,0 +1,10 @@
+id: way-to-ukraine
+name: "Way to Ukraine"
+type: ua-volunteer
+status: active
+handles: { x: WayToUkraine }
+links:
+  website: https://way-to-ukraine.com/en
+description: "Supply of vehicles to the AFU."
+notes: "NAFO contacts: [@LauraLambent](https://x.com/LauraLambent), [@WhatADdoing](https://x.com/WhatADdoing). mcfellaface seal of approval."
+last_verified: 2025-08-23

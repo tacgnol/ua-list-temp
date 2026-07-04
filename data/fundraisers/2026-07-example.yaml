@@ -1,0 +1,12 @@
+# Example entry so you can see rendering — delete once you add real ones.
+draft: true                # draft: true means it will NOT appear on the site
+org: dzygas-paw
+title: "Example: Mavic 3T thermal drones"
+beneficiary: "Example brigade, example direction"
+goal: { amount: 12000, currency: USD }
+raised: 8400
+announced: 2026-06-28
+expires: 2026-08-28
+status: active
+links:
+  x: https://x.com/dzygaspaw

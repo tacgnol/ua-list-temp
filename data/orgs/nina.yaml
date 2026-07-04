@@ -1,0 +1,9 @@
+id: nina
+name: "Nina"
+type: ua-volunteer
+status: active
+handles: { x: ninaselyna }
+links:
+  website: https://choko.link/standWithUkraine
+description: "Volunteer supporting UA Defenders. Fundraising for front supplies and fighting vatniks with NAFO. Patch dealer."
+last_verified: 2025-08-23

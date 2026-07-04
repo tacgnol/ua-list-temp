@@ -1,0 +1,10 @@
+id: here-and-now
+name: "Here and Now"
+type: ua-volunteer
+status: active
+handles: { x: here_and_now23 }
+links:
+  website: https://hereandnowcf.com
+description: "Original aim was building houses, but they appear to have branched out into helping the AFU."
+notes: "Website certificate has expired — verify current status before donating."
+last_verified: 2025-08-23

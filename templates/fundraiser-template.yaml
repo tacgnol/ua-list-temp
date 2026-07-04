@@ -1,0 +1,20 @@
+# Copy this file into data/fundraisers/ and rename it, e.g.
+#   2026-07-dzygas-paw-mavics.yaml
+# (date prefix keeps files sorted and names unique)
+
+org: dzygas-paw            # must match an id in data/orgs/
+title: "Short description of what's being raised"
+beneficiary: "Who it's for, e.g. 92nd Assault Brigade, Kupiansk direction"
+goal:
+  amount: 12000
+  currency: USD            # USD | EUR | GBP | UAH
+raised: 0                  # optional — update when you check; delete line if unknown
+announced: 2026-07-04      # date of the fundraiser post
+expires: 2026-09-04        # auto-moves to "past" after this date, even if you forget
+status: active             # active | completed | expired
+links:
+  x: https://x.com/.../status/...
+  # bluesky: https://bsky.app/profile/.../post/...
+  # donate: https://send.monobank.ua/jar/...
+  # web: https://...
+report: null               # link to the completion report once the fundraiser is done

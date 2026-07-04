@@ -1,0 +1,11 @@
+id: coast-of-life
+name: "Coast of Life"
+name_ua: "Берег Життя"
+type: ua-ngo
+status: active
+handles: { x: coastoflife_od }
+links:
+  linktree: https://linktr.ee/coastoflife_od
+  registration: https://opendatabot.ua/c/44794698
+description: "Provides trench candles, insect repellent, balms and similar supplies to the AFU."
+last_verified: 2025-08-23

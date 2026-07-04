@@ -1,0 +1,25 @@
+{{ define "main" }}
+<section class="intro">{{ .Content }}</section>
+
+<section class="directory">
+  <h2><span class="rule"></span>{{ i18n "scammers_heading" }}</h2>
+  {{ $items := slice }}
+  {{ range $f, $s := hugo.Data.scammers }}{{ $items = $items | append $s }}{{ end }}
+  <div class="cards">
+    {{ range sort $items "added" "desc" }}
+    <article class="card scammer" id="scam-{{ .id }}">
+      <header>
+        <h3>{{ .name }}</h3>
+        <div class="badges"><span class="badge scam">{{ i18n "badge_scam" }}</span></div>
+      </header>
+      <p class="desc">{{ .summary }}</p>
+      <ul class="links">
+        {{ range .handles }}<li><a href="https://x.com/{{ . }}" rel="nofollow">{{ partial "icon.html" "x" }}@{{ . }}</a></li>{{ end }}
+        {{ range .evidence }}<li><a href="{{ .url }}" class="strong">{{ partial "icon.html" "doc" }}{{ .label }}</a></li>{{ end }}
+      </ul>
+      {{ with .last_verified }}<p class="verified-stamp">{{ i18n "last_checked" }}: {{ . }}</p>{{ end }}
+    </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

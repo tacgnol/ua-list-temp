@@ -1,0 +1,9 @@
+id: united24
+name: "United24"
+type: ua-ngo
+status: active
+handles: { x: U24_gov_ua }
+links:
+  website: https://u24.gov.ua
+description: "Official fundraising platform of Ukraine."
+last_verified: 2025-08-23

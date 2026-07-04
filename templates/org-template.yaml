@@ -1,0 +1,41 @@
+# Copy into data/orgs/ and rename to <id>.yaml
+
+id: example-org            # lowercase, hyphens only; used for anchors and fundraiser linking
+name: "Organisation Name"
+# name_ua: "Українська назва"      # optional
+type: ua-ngo               # ua-ngo | ua-volunteer | foreign-ngo | foreign-volunteer
+status: active             # active | inactive
+handles: { x: handle_without_at }
+# handles: { x: handle, bluesky: name.bsky.social }
+links:
+  website: https://example.org
+  # transparency: https://example.org/reports
+  # donate: https://...
+  # registration:
+  #   ua-ngo:      https://opendatabot.ua/c/XXXXXXXX
+  #   foreign-ngo: e.g. https://register-of-charities.charitycommission.gov.uk/...
+  #                or https://apps.irs.gov/app/eos/ (501(c)(3))
+  # other:
+  #   - { label: "Linktree", url: "https://linktr.ee/..." }
+description: "One or two sentences on what they do."
+# notes: "Optional extra context, markdown allowed."
+# verified_by: "[@handle](https://x.com/handle)"
+# payment_note: "PayPal: name@example.com"
+last_verified: 2026-07-04
+
+# --- Optional extras ---
+# warning: "Negative feedback text, shown in red with a warning icon."
+# links:
+#   linktree: https://linktr.ee/...
+#   monobank: https://send.monobank.ua/jar/...
+#   privat:   https://privat24.ua/send/...
+# paypal: ["email@example.com"]           # renders a direct PayPal payment link
+# handles:
+#   x: handle
+#   bluesky: name.bsky.social
+#   facebook: pagename                    # or full URL
+#   telegram: channelname                 # or full URL
+#   whatsapp: "380XXXXXXXXX"              # phone in international format, or full URL
+#   instagram: handle
+#   tiktok: handle
+#   signal: "https://signal.me/#p/..."

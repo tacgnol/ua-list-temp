@@ -1,0 +1,6 @@
+{{ with .facebook }}<li><a href="{{ if hasPrefix . "http" }}{{ . }}{{ else }}https://facebook.com/{{ . }}{{ end }}">{{ partial "icon.html" "facebook" }}Facebook</a></li>{{ end }}
+{{ with .telegram }}<li><a href="{{ if hasPrefix . "http" }}{{ . }}{{ else }}https://t.me/{{ . }}{{ end }}">{{ partial "icon.html" "telegram" }}Telegram</a></li>{{ end }}
+{{ with .whatsapp }}<li><a href="{{ if hasPrefix . "http" }}{{ . }}{{ else }}https://wa.me/{{ . }}{{ end }}">{{ partial "icon.html" "whatsapp" }}WhatsApp</a></li>{{ end }}
+{{ with .instagram }}<li><a href="{{ if hasPrefix . "http" }}{{ . }}{{ else }}https://instagram.com/{{ . }}{{ end }}">{{ partial "icon.html" "instagram" }}Instagram</a></li>{{ end }}
+{{ with .tiktok }}<li><a href="{{ if hasPrefix . "http" }}{{ . }}{{ else }}https://tiktok.com/@{{ . }}{{ end }}">{{ partial "icon.html" "tiktok" }}TikTok</a></li>{{ end }}
+{{ with .signal }}<li><a href="{{ if hasPrefix . "http" }}{{ . }}{{ else }}https://signal.me/#p/{{ . }}{{ end }}">{{ partial "icon.html" "signal" }}Signal</a></li>{{ end }}

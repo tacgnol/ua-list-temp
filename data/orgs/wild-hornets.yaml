@@ -1,0 +1,12 @@
+id: wild-hornets
+name: "Wild Hornets"
+name_ua: "Дикі Шершні"
+type: ua-ngo
+status: active
+handles: { x: wilendhornets }
+links:
+  website: https://dykishershni.com/en.html
+  monobank: https://send.monobank.ua/jar/E5kHzqvBb
+  registration: https://opendatabot.ua/c/45364185
+description: "Production of FPV combat drones."
+last_verified: 2025-08-23

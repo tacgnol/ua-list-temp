@@ -1,0 +1,13 @@
+id: lviv-volunteer-kitchen
+name: "Lviv Volunteer Kitchen"
+name_ua: "Львівська волонтерська кухня"
+type: ua-ngo
+status: active
+handles: { x: LVKitchen2014 }
+links:
+  linktree: https://linktr.ee/lvivskavolonterska
+  registration: https://opendatabot.ua/c/42022750
+  other:
+    - { label: "Second linktree", url: "https://linktr.ee/lvkitchen2014" }
+description: "Supply of MRE (ready-to-eat meals) to the AFU."
+last_verified: 2025-08-23

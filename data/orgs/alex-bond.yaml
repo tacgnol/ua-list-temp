@@ -1,0 +1,9 @@
+id: alex-bond
+name: "Alex Bond"
+type: ua-volunteer
+status: active
+handles: { x: AlexBondODUA }
+links:
+  website: https://alexbondodua.notepin.co/alex-bond
+description: "Prolific volunteer and supporter of the AFU."
+last_verified: 2025-08-23

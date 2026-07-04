@@ -1,0 +1,10 @@
+id: ipas
+name: "International Public Assistance Service"
+name_ua: "Міжнародна служба громадської допомоги"
+type: ua-ngo
+status: active
+handles: { x: _IPAS_co }
+links:
+  registration: https://opendatabot.ua/c/44934255
+description: "Miscellaneous charitable activities. Based in Kharkiv."
+last_verified: 2025-08-23

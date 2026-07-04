@@ -1,0 +1,7 @@
+# Copy into data/follow/ and rename to <id>.yaml
+id: example
+name: "Name"
+handles: { x: handle_without_at }
+category: "Journalist"          # e.g. Journalist | OSINT / analysis | Fact-checking | Official
+why: "One or two sentences on why they're worth following."
+last_verified: 2026-07-04

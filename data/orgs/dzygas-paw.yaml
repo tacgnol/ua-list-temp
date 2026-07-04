@@ -1,0 +1,12 @@
+id: dzygas-paw
+name: "Dzyga's Paw Charity Fund"
+type: ua-ngo
+status: active
+handles: { x: dzygaspaw }
+links:
+  website: https://dzygaspaw.com
+  transparency: https://dzygaspaw.com/transparency
+  registration: https://opendatabot.ua/c/44831336
+description: "Supply of high-tech equipment to the UA military."
+notes: "Has the best transparency reports I've ever seen from a UA org."
+last_verified: 2025-08-23

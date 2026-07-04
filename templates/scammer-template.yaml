@@ -1,0 +1,11 @@
+# Copy into data/scammers/ and rename to <id>.yaml
+# HOUSE RULE: only add entries with PUBLIC documentation you can link to.
+# Describe documented behaviour, attribute allegations to their source.
+id: example
+name: "Account name(s)"
+handles: [handle1, handle2]     # X handles without @
+summary: "What they do, factually. Attribute: 'documented by X', 'exposed by Y'."
+evidence:
+  - { label: "Exposure thread by @someone", url: "https://x.com/.../status/..." }
+added: 2026-07-04
+last_verified: 2026-07-04

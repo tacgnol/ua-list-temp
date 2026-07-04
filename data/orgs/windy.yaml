@@ -1,0 +1,9 @@
+id: windy
+name: "Windy"
+type: ua-volunteer
+status: active
+handles: { x: Sayravem }
+links:
+  linktree: https://linktr.ee/sayravem
+description: "Hunts war-grifters and fundraises for the AFU."
+last_verified: 2025-08-23
